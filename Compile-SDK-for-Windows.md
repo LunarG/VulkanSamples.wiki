@@ -17,5 +17,4 @@ md build <br/>
 cd build <br/>
 pause <br/>
 cmake -G "Visual Studio 14 Win64" .. <br/>
-devenv vulkan_samples.sln <br/>
-
+devenv vulkan_samples.sln
