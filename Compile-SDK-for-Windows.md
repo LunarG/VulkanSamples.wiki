@@ -1,4 +1,4 @@
-:: Compile first Glslang and Spirv after Samples
+`:: Compile first Glslang and Spirv after Samples
 cd %VULKAN_SDK%
 cd glslang
 md build
@@ -17,5 +17,5 @@ md build
 cd build
 pause
 cmake -G "Visual Studio 14 Win64" ..
-devenv vulkan_samples.sln
+devenv vulkan_samples.sln`
 
