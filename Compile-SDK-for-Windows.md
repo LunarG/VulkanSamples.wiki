@@ -5,13 +5,13 @@ md build <br/>
 cd build <br/>
 cmake -G "Visual Studio 14 Win64" .. <br/>
 devenv glslang.sln <br/>
-cd ..\.. <br/>
+cd ..\\.. <br/>
 cd spirv-tools <br/>
 md build <br/>
 cd build <br/>
 cmake -G "Visual Studio 14 Win64" .. <br/>
 devenv spirv-tools.sln <br/>
-cd ..\.. <br/>
+cd ..\\.. <br/>
 cd samples <br/>
 md build <br/>
 cd build <br/>
